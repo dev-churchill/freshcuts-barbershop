@@ -1,0 +1,12 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; background: #111; color: #fff; text-align: center; }
+header { padding: 60px 20px; background: linear-gradient(#000, #222); }
+header h1 { font-size: 38px; color: #f5c518; }
+header p { margin: 15px 0 25px; color: #ddd; }
+.btn { display: inline-block; background: #25D366; color: #fff; padding: 15px 30px; border-radius: 30px; text-decoration: none; font-weight: bold; font-size: 18px; }
+section { padding: 40px 20px; max-width: 600px; margin: auto; }
+h2 { color: #f5c518; margin: 25px 0 20px; }
+.card { background: #1e1e1e; border: 1px solid #333; border-radius: 12px; padding: 20px; margin: 12px 0; display: flex; justify-content: space-between; align-items: center; }
+.price { color: #f5c518; font-weight: bold; font-size: 20px; }
+section p { margin: 10px 0; color: #ddd; }
+footer { padding: 30px 20px; background: #000; color: #888; }
